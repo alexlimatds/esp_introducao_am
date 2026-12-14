@@ -13,6 +13,7 @@ Conteúdo da disciplina de Introdução ao Aprendizado de Máquina no curso de e
 - [Estudo de caso de classificação sobre um dataset desbalanceado + atividade](estudo_de_caso_wine_dataset.ipynb)
 - [7 - Classificação com floresta aleatória](https://github.com/alexlimatds/esp_introducao_am/blob/main/07_classificacao_random_forest.ipynb)
 - [8 - Regressão](https://github.com/alexlimatds/esp_introducao_am/blob/main/08_regressao.ipynb)
+- [9 - Análise de Componentes Principais](https://github.com/alexlimatds/esp_introducao_am/blob/main/estudo_de_caso_wine_dataset.ipynb)
 
 ## Recursos extras
 
